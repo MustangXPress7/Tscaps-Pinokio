@@ -33,7 +33,7 @@ module.exports = {
     {
       method: "uri.open",
       params: {
-        uri: "{{input.event[1]}}"
+        uri: "{{local.url}}"
       }
     }
   ]
